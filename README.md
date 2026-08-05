@@ -27,4 +27,4 @@ $ forge test
 
 ## Disclaimer
 
-These contracts are intentionally insecure. Do **not** deploy them to any live network or use them in production.
+These overall contracts are intentionally insecure. Do **not** deploy them to any live network or use them in production.
