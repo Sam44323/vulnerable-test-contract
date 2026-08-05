@@ -2,7 +2,7 @@
 
 This is a **test repository** containing intentionally vulnerable smart contracts.
 
-It serves as an **analyzer benchmark set** for the [audit-agent-workflow](https://github.com/anomalyco/opencode) — a collection of deliberately buggy Solidity contracts used to evaluate and exercise security analyzers/audit agents.
+It serves as an **analyzer benchmark set** for the agents — a collection of deliberately buggy Solidity contracts used to evaluate and exercise security analyzers/audit agents.
 
 ## Purpose
 
