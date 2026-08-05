@@ -10,6 +10,10 @@ out/
 # Docs
 docs/
 
+# Internal planning / bug map (not part of audit scope)
+plan.md
+BUGS.md
+
 # Dotenv file
 .env
 ..gpg
