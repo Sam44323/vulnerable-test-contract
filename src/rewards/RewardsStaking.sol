@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {MockERC20} from "./MockERC20.sol";
+import {MockERC20} from "../mocks/MockERC20.sol";
 
 /// @notice Share-based staking rewards. Users stake `stakeToken` to earn
 /// `rewardToken` distributed pro-rata over time. Uses a simple

@@ -2,14 +2,14 @@
 pragma solidity ^0.8.20;
 
 import {Test} from "forge-std/Test.sol";
-import {MockERC20} from "../src/MockERC20.sol";
-import {PriceOracle} from "../src/PriceOracle.sol";
-import {InterestRateModel} from "../src/InterestRateModel.sol";
-import {LiquidationEngine} from "../src/LiquidationEngine.sol";
-import {RewardsStaking} from "../src/RewardsStaking.sol";
-import {Market} from "../src/Market.sol";
-import {YieldLend} from "../src/YieldLend.sol";
-import {GovernorLite} from "../src/GovernorLite.sol";
+import {MockERC20} from "../src/mocks/MockERC20.sol";
+import {PriceOracle} from "../src/oracle/PriceOracle.sol";
+import {InterestRateModel} from "../src/risk/InterestRateModel.sol";
+import {LiquidationEngine} from "../src/risk/LiquidationEngine.sol";
+import {RewardsStaking} from "../src/rewards/RewardsStaking.sol";
+import {Market} from "../src/core/Market.sol";
+import {YieldLend} from "../src/core/YieldLend.sol";
+import {GovernorLite} from "../src/governance/GovernorLite.sol";
 
 contract YieldLendTest is Test {
     MockERC20 token;

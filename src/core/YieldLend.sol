@@ -2,7 +2,7 @@
 pragma solidity ^0.8.20;
 
 import {Market} from "./Market.sol";
-import {MockERC20} from "./MockERC20.sol";
+import {MockERC20} from "../mocks/MockERC20.sol";
 
 /// @notice Protocol hub: registers lending markets, holds global protocol
 /// parameters, and centralizes owner controls + pause.

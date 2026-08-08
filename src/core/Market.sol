@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {MockERC20} from "./MockERC20.sol";
-import {PriceOracle} from "./PriceOracle.sol";
-import {InterestRateModel} from "./InterestRateModel.sol";
-import {LiquidationEngine} from "./LiquidationEngine.sol";
+import {MockERC20} from "../mocks/MockERC20.sol";
+import {PriceOracle} from "../oracle/PriceOracle.sol";
+import {InterestRateModel} from "../risk/InterestRateModel.sol";
+import {LiquidationEngine} from "../risk/LiquidationEngine.sol";
 
 /// @notice Per-asset lending market. Users supply the underlying token to earn
 /// interest and may borrow against their supplied collateral (single-asset,
